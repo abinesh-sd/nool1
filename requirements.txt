@@ -1,0 +1,6 @@
+FastAPI
+Uvicorn
+Pillow
+Requests
+python-dotenv
+python-multipart
